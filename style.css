@@ -1,0 +1,69 @@
+body {
+    background-color: #eaf4ff;
+}
+
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    
+    border: 3px solid #dbeaff;
+}
+
+
+header h1 {
+    color: #4a6fa5;
+}
+
+
+.btn-primary {
+    background-color: #6da1fa;
+    border-color: #a7c7ff;
+    color: #ffffff;
+}
+
+.btn-success {
+    background-color: #b8f2e6;
+    border-color: #b8f2e6;
+    color: #00332e;
+}
+
+.btn-info {
+    background-color: #cce7ff;
+    border-color: #cce7ff;
+    color: #003a5c;
+}
+
+.btn-secondary {
+    background-color: #d9d9e8;
+    border-color: #d9d9e8;
+    color: #333333;
+}
+
+.btn-light {
+    background-color: #f7f7ff;
+    border-color: #f7f7ff;
+    color: #4a4a4a;
+}
+
+
+.carousel-inner img {
+    border-radius: 10px;
+}
+
+
+.col-12 {
+    margin-bottom: 20px;
+}
+
+.quick-tip-btn {
+    margin-bottom: 18px;
+    padding: 12px 0;
+}
